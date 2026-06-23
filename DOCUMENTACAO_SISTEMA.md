@@ -42,4 +42,3 @@ O sistema opera em uma topologia em estrela, utilizando o protocolo **WebSocket*
 | `estado_completo`| Servidor | Envia o catálogo atualizado e o status de todo o salão para sincronização inicial. |
 
 ---
-*Documentação técnica consolidada do projeto EatUP.*
